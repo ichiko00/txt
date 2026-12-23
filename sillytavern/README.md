@@ -1,12 +1,15 @@
-# 大燕旧梦 · 手机下载与阅读
+# 大燕旧梦 · PNG角色卡
 
-- **[下载完整导入包 ZIP（约128 KB）](https://raw.githubusercontent.com/ichiko00/txt/main/sillytavern/dayan-import.zip)**
+- **[下载最终PNG角色卡（约265 KB，世界书已内嵌）](https://raw.githubusercontent.com/ichiko00/txt/main/sillytavern/dayan-card.png)**
+- [备用JSON导入包 ZIP（约128 KB）](https://raw.githubusercontent.com/ichiko00/txt/main/sillytavern/dayan-import.zip)
 - [在线阅读16阶段主线](main-plot.md)
 - [查看26个人物档案](characters.yaml)
 - [单独下载角色卡 JSON](https://raw.githubusercontent.com/ichiko00/txt/main/sillytavern/dayan-card.json)
 - [单独下载世界书 JSON](https://raw.githubusercontent.com/ichiko00/txt/main/sillytavern/dayan-worldbook.json)
 
-推荐下载ZIP后解压，在SillyTavern导入其中的角色卡JSON。ZIP内部使用中文文件名，网页上的单文件使用英文文件名，内容相同。若手机点开JSON显示文字，可使用浏览器的下载或保存功能。
+推荐直接下载PNG原文件，在SillyTavern的角色管理中导入。角色资料与完整55条世界书都在这一张PNG中，无需解压或另外下载JSON。若酒馆询问是否导入内嵌世界书，确认即可。请保存PNG原文件，截图或经过图片软件重新保存的版本可能丢失卡片数据。
+
+PNG采用轻量书名封面，尺寸600×900。已验证图像解码、PNG结构与校验值，以及从元数据回读的角色和世界书与原JSON完整一致；默认阶段和隐藏条目开关不变。格式依据：[SillyTavern角色卡PNG读写实现](https://github.com/SillyTavern/SillyTavern/blob/release/src/character-card-parser.js)。
 
 ---
 
@@ -16,7 +19,8 @@
 
 ## 文件与条目
 
-- `dayan-card.json`：Character Card V2，内嵌完整世界书，推荐先导入这个。
+- `dayan-card.png`：最终推荐版本，一张PNG内嵌角色资料与完整世界书。
+- `dayan-card.json`：同一份Character Card V2数据，作为备用。
 - `dayan-worldbook.json`：同内容的独立世界书，供手动导入或已有角色卡时使用。
 - `characters.yaml`：26个完整人物档案，字段遵循你提供的模板。
 - `main-plot.md`：16阶段的可阅读剧情整理，含原著结局与可分歧方向。
@@ -31,7 +35,7 @@
 
 ## 导入
 
-1. 在SillyTavern的角色管理中选择导入角色，选中`dayan-card.json`。
+1. 在SillyTavern的角色管理中选择导入角色，选中`dayan-card.png`。
 2. 若界面询问是否导入内嵌世界书，选择导入；若未自动关联，在角色的更多选项中查找“Import Card Lore／导入角色世界书”，并确认角色关联的是“大燕旧梦·群像世界书”。不同版本文字可能略有不同。
 3. 也可以从世界书管理导入`dayan-worldbook.json`，再把它设为本卡的主要世界书。两种方式二选一，避免同时挂载相同内容造成重复注入。
 4. 新建聊天，从落水苏醒开场即可。无需另建26张人物卡，也无需启用群聊。
@@ -80,4 +84,4 @@
 
 NSFW_information保留你给的完整结构。本版不写露骨内容；未成年或年龄不明人物不增补性相关经历、习惯与偏好。成年人物仅在有依据时保留非露骨婚恋事实。null／空列表表示未设定或未收录，不表示“无经历”或“无界限”。开局{{user}}未及笄，及笄也不等于年满十八岁。
 
-角色卡开场为按原作处境编写的互动场景，并非原文摘录。所有文件均为纯文本；压缩包不含小说原文、图片、模型、脚本或第三方库。
+角色卡开场为按原作处境编写的互动场景，并非原文摘录。最终PNG内嵌完整卡片数据；备用ZIP仅收录纯文本资料，不含小说原文、图片、模型、脚本或第三方库。
